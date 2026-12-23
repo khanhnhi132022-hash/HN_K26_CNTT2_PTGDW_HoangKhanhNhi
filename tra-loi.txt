@@ -14,7 +14,7 @@ Câu 2 :
 - Sửa:
   <form action="/tim" method="get">
    <label for="q">Từ khóa</label>
-   <input id="q" name="q" value="anh pho">
+   <input id="tu" name="q" value="anh pho">
    <input type="radio" name="buoi" value="sang" checked>
    <input type="checkbox" name="tang" value="1">
    <button>Tìm</button>
